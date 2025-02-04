@@ -20,7 +20,6 @@ Added details to readme
 * Wrote section 1.2 Intended Audience and Reading of SRS document
 
 ### Meeting 4: 02/04/25 
-#### 8:45am-10:00am
+#### 8:45am-11:00am
 * Getting Wiki (Meetings) up to date from past meetings
-* Edit readme
-* Figure out pull requests
+* Completed readme - need to proof read prior to Sprint 1 deadline
