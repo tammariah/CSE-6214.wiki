@@ -3,13 +3,21 @@
 * Determined group - Individual/Solo Group (Online Student)
 * Created repo - https://github.com/tammariah/CSE-6214 
 * Added minimal details to readme
+* Read over SRS Template to get a general idea
+* Changed the title page of SRS Template
 
 ### Meeting 2: 01/29/25
 #### 2:00pm-2:30pm
 Added details to readme
-* headers 
-* objective description
-* team member information
+* Headers 
+* Objective description
+* Team member information
+* Wrote section 1.1 purpose of SRS document
+
+### Meeting 3: 01/31/25
+#### 1:00pm- 2:00pm
+* Wrote section 1.2 Document Conventions of SRS document
+* Wrote section 1.2 Intended Audience and Reading of SRS document
 
 ### Meeting 3: 02/04/25 
 #### 8:45am-10:00am
