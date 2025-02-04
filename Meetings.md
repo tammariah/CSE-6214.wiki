@@ -19,7 +19,7 @@ Added details to readme
 * Wrote section 1.2 Document Conventions of SRS document
 * Wrote section 1.2 Intended Audience and Reading of SRS document
 
-### Meeting 3: 02/04/25 
+### Meeting 4: 02/04/25 
 #### 8:45am-10:00am
 * Getting Wiki (Meetings) up to date from past meetings
 * Edit readme
