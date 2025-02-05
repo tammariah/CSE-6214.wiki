@@ -29,3 +29,4 @@ Added details to readme
 #### 9:30am-11:00am
 * Edited Home Wiki
 * Did user stories- in Wiki-> Sprint 1
+* Uploaded SRS document to GitHub to keep track of changes
