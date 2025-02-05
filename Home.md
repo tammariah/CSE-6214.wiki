@@ -5,7 +5,7 @@ Welcome to the CSE-6214 wiki!
 * SRS Document
 * User Stories
 * Readme 
-* Meetings
+
 ### [[Sprint 2|Sprint 2]]
 
 
