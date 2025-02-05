@@ -1,3 +1,4 @@
+# Sprint 1: Meeting Log
 ## Meeting 1: 01/27/25 
 #### 3:30pm-4:00pm
 * Determined group - Individual/Solo Group (Online Student)
