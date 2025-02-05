@@ -23,3 +23,8 @@ Added details to readme
 #### 8:45am-11:00am
 * Getting Wiki (Meetings) up to date from past meetings
 * Completed readme - need to proof read prior to Sprint 1 deadline
+
+## Meeting 5: 02/05/25
+#### 9:30am-11:00am
+* Edited Home Wiki
+* Did user stories- in Wiki-> Sprint 1
