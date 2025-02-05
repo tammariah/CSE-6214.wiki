@@ -14,4 +14,4 @@ Welcome to the CSE-6214 wiki!
 ### Sprint 4: TBD
 
 # Meetings
-### [[Meetings |Meetings]]
+### [[Meeting Log |Meetings]]
