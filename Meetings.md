@@ -30,3 +30,8 @@ Added details to readme
 * Edited Home Wiki
 * Did user stories- in Wiki-> Sprint 1
 * Uploaded SRS document to GitHub to keep track of changes
+
+## Meeting 6: 02/10/25
+#### 3:30pm-4:30pm
+* Showed TA SRS document and Github
+* Wrote 4 System features in SRS Document
