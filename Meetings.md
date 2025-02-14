@@ -47,7 +47,7 @@ Added details to readme
 
 ## Meeting 9: 02/14/25
 #### 10:00-12:00pm
-*Finished Section 4
-*Finished Section 5
-*Peer Review
-*Proof Read
+* Finished Section 4
+* Finished Section 5
+* Peer Review
+* Proof Read
