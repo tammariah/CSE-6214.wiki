@@ -35,3 +35,19 @@ Added details to readme
 #### 3:30pm-4:30pm
 * Showed TA SRS document and Github
 * Wrote 4 System features in SRS Document
+
+## Meeting 7: 02/11/25
+#### 1:00pm-2:00pm
+*Finished section 3
+
+## Meeting 8: 02/13/25
+#### 2:00-3:00pm
+*Finished section 1
+*Finished section 2
+
+## Meeting 9: 02/14/25
+#### 10:00-12:00pm
+*Finished Section 4
+*Finished Section 5
+*Peer Review
+*Proof Read
