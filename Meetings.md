@@ -1,3 +1,17 @@
+# Overview
+This page documents meetings and what tasks were accomplished during said meetings. Per sprint, the meetings are organized chronologically (Meeting 1 then Meeting 2). The Sprints are organized by the most recent ( e.g. Sprint 2 then Sprint 1 ).
+#Sprint 2: Meeting Log
+## Meeting 1: 02/21/25
+#### 12:00pm - 12:30pm
+* Looked over Sprint 2 Grading Rubric
+* Started thinking about how to divide tasks
+
+## Meeting 2: 02/26/25
+#### 12:30pm - 1:45pm
+* Created tasks to complete in the issues section
+* Updated the Wiki Sprint 2 Section
+* Documented current meeting and past meeting 
+
 # Sprint 1: Meeting Log
 ## Meeting 1: 01/27/25 
 #### 3:30pm-4:00pm
