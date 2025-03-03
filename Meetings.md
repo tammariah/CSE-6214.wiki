@@ -12,6 +12,11 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Updated the Wiki Sprint 2 Section
 * Documented current meeting and past meeting 
 
+## Meeting 3: 02/28/25
+## 1:00pm - 2:30pm
+* Created Use Case Diagram
+
+
 # Sprint 1: Meeting Log
 ## Meeting 1: 01/27/25 
 #### 3:30pm-4:00pm
