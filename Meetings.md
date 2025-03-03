@@ -13,7 +13,7 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Documented current meeting and past meeting 
 
 ## Meeting 3: 02/28/25
-## 1:00pm - 2:30pm
+#### 1:00pm - 2:30pm
 * Created Use Case Diagram
 
 
