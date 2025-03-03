@@ -16,6 +16,12 @@ This page documents meetings and what tasks were accomplished during said meetin
 #### 1:00pm - 2:30pm
 * Created Use Case Diagram
 
+## Meeting 4: 03/03/25
+#### 1:00pm - 3:00pm
+* Created sequence diagram for login use case
+* Created state diagram for login use case
+* created activity diagram for login use case
+
 
 # Sprint 1: Meeting Log
 ## Meeting 1: 01/27/25 
