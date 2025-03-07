@@ -21,6 +21,10 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Created sequence diagram for login use case
 * Created state diagram for login use case
 * created activity diagram for login use case
+## Meeting 5: 03/06/25
+##### 10:00pm - 11:00pm
+* Created class diagram
+* Created 3 tier Architecture Diagram
 
 
 # Sprint 1: Meeting Log
