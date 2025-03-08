@@ -15,7 +15,8 @@ Welcome to the CSE-6214 wiki!
 * Plan for Sprint 3
 
 ### Sprint 3: TBD
-
+* Test plan 
+* Start Coding
 ### Sprint 4: TBD
 
 # Meetings
