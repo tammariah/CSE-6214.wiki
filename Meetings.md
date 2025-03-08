@@ -26,6 +26,11 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Created class diagram
 * Created 3 tier Architecture Diagram
 
+## Meeting 6: 03/07/25
+#### 7:00pm-9:00pm
+* Updated sprint 3 goals
+* Component diagrams 
+* create issues for sprint 3
 
 # Sprint 1: Meeting Log
 ## Meeting 1: 01/27/25 
