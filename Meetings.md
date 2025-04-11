@@ -6,6 +6,29 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Began development
 * Watched tutorials
 
+## Meeting 2: 03/21/25
+#### 12:00pm - 3:30pm
+* Continued development on local device
+* Messed around with AWS Postgres Datababse
+* Messed around with AWS s3 buckets
+
+## Meeting 3: 03/25/25
+#### 1:00pm - 4:00pm
+* Determined to hold off on AWS until next Sprint
+* Got Login and Log out screens
+
+## Meeting 4: 03/31/25
+#### 2:00pm - 5:00pm
+* Worked on dashboard for seller/admin
+* Worked on dashboard for customer
+
+## Meeting 5: 04/03/25
+#### 9:00am - 11:30am
+* Continued development
+* Started to work on product page
+
+
+
 # Sprint 2: Meeting Log
 ## Meeting 1: 02/21/25
 #### 12:00pm - 12:30pm
