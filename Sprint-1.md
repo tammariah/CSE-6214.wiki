@@ -10,7 +10,7 @@ Grading rubric: [Sprint 1 Grading Rubric](https://github.com/user-attachments/fi
 |1| 1.0.0      | Roles                       | As a user, I want to have a role as one of the following: Buyer, Seller, or Admin.|
 |2| 1.1.0      | New Profile                 | As an incoming user, I want to create an account with my email and set my role.   |
 |3| 1.2.0      | Authentication              | As a user, I want to login with a username and password.                          |
-|4| 2.0.0      | Searching Products          | As a buyer, I want to search products by name and category. |
+|4| 2.0.0      | Searching Products          | As a buyer, I want to search products by name. |
 |5| 2.0.1      | Search Quantity             | As a buyer, I want the search results of products with quantity of 1 more to appear|
 |6| 2.0.2      | Filtering Products          | As a buyer, I want to filter searched products by additional categories and price. |
 |7| 2.1.0      | Comparing Products          | As a buyer, I want to compare products by using a sort tool, that can sort price from highest to lowest and  |8lowest to highest. |
