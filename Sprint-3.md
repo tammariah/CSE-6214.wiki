@@ -8,7 +8,10 @@
 * 4.0.3- Restrict Users
 * 4.1.0- Oversee New Listings
 * 4.1.1- Approving New Listings
-* 3.3.0 - Listing Products
+* 3.3.0- Listing Products
+* 3.3.1- Edit Listings
+* 3.3.2- Delete Listings
+ 
 ## Pending Stories for this Sprint
 * 2.0.0- Searching Products
 * 2.0.1- Search Quantity
