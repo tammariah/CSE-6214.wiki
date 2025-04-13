@@ -13,10 +13,11 @@
 * 3.3.2- Delete Listings
 * 2.0.0- Searching Products
 * 2.0.2- Filtering Products
+ 2.1.0- Comparing Products
+
  
 ## User Stories for Sprint 4
 * 2.0.1- Search Quantity
-* 2.1.0- Comparing Products
 * 2.2.0- Shipping Information
 * 2.2.1- Purchasing Available Products
 * 2.3.0- Return Request
