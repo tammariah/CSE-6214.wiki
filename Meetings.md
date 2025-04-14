@@ -28,11 +28,24 @@ This page documents meetings and what tasks were accomplished during said meetin
 * Started to work on product page
 
 ## Meeting 6: 04/11/25
-## 8:00am - 12:00pm
+#### 8:00am - 12:00pm
 * Uploaded code to github- accidentally deleted all files in repo during process
 * Redid the read me
 * Reuploaded diagrams 
 * Reuploaded SRS
+
+## Meeting 7: 04/12/25
+#### 8:00pm-11:00pm
+* Finalized code for Sprint 3
+* Made the video of the website for Sprint 3
+
+## Meeting 8: 04/13/25
+#### 6:00pm-7:30pm
+* Finished Test Plan
+* Did Peer Review - Submitted 
+* Submitted Sprint 3 
+
+ 
 
 
 # Sprint 2: Meeting Log
