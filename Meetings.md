@@ -1,5 +1,21 @@
 # Overview
 This page documents meetings and what tasks were accomplished during said meetings. Per sprint, the meetings are organized chronologically (Meeting 1 then Meeting 2). The Sprints are organized by the most recent (e.g. Sprint 2 then Sprint 1).
+# Sprint 4: Meeting Log
+## Meeting 1: 04/19/25
+#### 12:00pm-1:00pm
+* Planning Last Sprint
+* Completed Reflection Document
+
+## Meeting 2: 04/24/25
+#### 1:00pm-3:30pm
+* Coded the cart 
+* Changed some models
+
+#### Meeting 3: 04/30/25
+#### 2:00pm-4:00pm
+* Continued coding
+* Updated Github
+
 # Sprint 3: Meeting Log
 ## Meeting 1: 03/19/25
 #### 12:00pm- 03:30pm
