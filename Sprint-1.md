@@ -16,7 +16,7 @@ Grading rubric: [Sprint 1 Grading Rubric](https://github.com/user-attachments/fi
 |7| 2.1.0      | Comparing Products          | As a buyer, I want to compare products by using a sort tool, that can sort price from highest to lowest and  |8lowest to highest. |
 |9| 2.2.0      | Shipping Information        | As a buyer, I want to fill in my name, address, contact information, phone number, and payment information before I can buy a product.|
 |10| 2.2.1       | Purchasing Available Products | As a buyer, I want to only have the ability to purchase products that are in stock. | 
-|11| 2.3.0      | Return Request            | As a buyer, I want the return request form to include my name, product name, product quantity, and reason for returning. |
+|11| 2.3.0      | Return Request            | As a buyer, I want the return request form to include the product name and reason for returning. |
 |12| 2.3.1      | Return Progress          | As a buyer, I want to see updates on the return process when I start a return. |
 |13| 2.3.2      | Return Approved          | As a buyer, I want to receive an update once the seller approves my refund request. |
 |14| 2.3.3      | Refund initiated         | As a buyer, I want to receive my refund once the seller notifies the system the returned item was received. | 
