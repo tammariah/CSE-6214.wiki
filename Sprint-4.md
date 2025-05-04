@@ -4,10 +4,6 @@
 * 2.3.0- Return Request
 * 2.3.1- Return Progress
 * 2.2.0- Shipping Information
-
-## Pending User Stories
-
-
 * 2.3.3- Return Initiated
 * 3.1.0- Order Notification
 * 3.1.1- Return Request Notification
